@@ -1,0 +1,76 @@
+body{
+    background-color: lightseagreen;
+    text-align: center;
+    font-family: sans-serif;
+}
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Nick{
+    color: black;
+}
+
+.img{
+    width:150px;
+    border-radius: 50%;
+    border:4px solid plum;
+}
+.age{
+    background-color: palevioletred;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 5px;
+}
+.dob{
+    background-color: palevioletred;
+    padding-left: 2px;
+    padding-right: 2px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-top: 2px;
+    border-radius: 5px;
+}
+
+.img-gift{
+    background-image: url("gift-cover.jpg");
+    height: 400px;
+    width: 400px;
+    margin:auto;
+    background-size: cover;
+    border:6px solid white;
+    border-radius: 5px;
+}
+
+#img-gift-birthday:hover{
+    background-image: url("birthday.png");
+}
+
+#img-gift-happy:hover{
+    background-image: url("happy.gif");
+}
+
+#img-gift-hot:hover{
+    background-image: url("hot.gif");
+}
+
+#img-gift-badass:hover{
+    background-image: url("badass.gif");
+}
+
+#img-gift-genius:hover{
+    background-image: url("genius.gif");
+}
+
+#img-gift-cheers:hover{
+    background-image: url("cheers.gif");
+}
+
+#img-gift-again:hover{
+    background-image: url("again.gif");
+}
+
